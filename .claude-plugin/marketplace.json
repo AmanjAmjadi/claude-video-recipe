@@ -1,0 +1,12 @@
+{
+  "name": "claude-video-recipe",
+  "owner": { "name": "Amanj Amjadi" },
+  "metadata": { "description": "Narrated demo and explainer videos made with Claude Code, on macOS and Windows." },
+  "plugins": [
+    {
+      "name": "video-recipe",
+      "source": "./plugins/video-recipe",
+      "description": "Narrated demo videos (handheld + web panel side by side) and code-drawn explainer videos, with captions, a voice and checks."
+    }
+  ]
+}

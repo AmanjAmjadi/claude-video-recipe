@@ -1,0 +1,6 @@
+# Made by the tools; big and easy to make again.
+tmp/
+out/
+audio/draft/
+timeline.json
+web/data.js
