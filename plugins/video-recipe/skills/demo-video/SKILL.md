@@ -34,8 +34,8 @@ video. Follow all of them for any video about a task, a bug or a fix.
    frame. Show:
    - the **setting** that turns the behaviour on, and its value. Show it on screen before the
      take, and again if it changes during the take;
-   - the **record** the action creates or changes: the transfer, the upload, the log row, the
-     inventory. Refresh it after the action and **highlight the changed row**.
+   - the **record** the action creates or changes: the order, the upload, the log row, the
+     saved record. Refresh it after the action and **highlight the changed row**.
 
    A phone-only video is allowed only when no panel page shows the data. Then say so to the
    user, with the reason, **before** recording. Do not quietly copy the layout of an earlier
@@ -49,8 +49,8 @@ video. Follow all of them for any video about a task, a bug or a fix.
    understand the changes" when silent parts were sped up.
 4. **One caption per step.** Each step gets a caption card on screen: "STEP n OF N · THE FIX",
    a short heading, and one plain sentence **that names the condition and the result**, in the
-   product's own words ("The override would remove 710 of 727 assets, 97.7 %, over the 10 %
-   limit: refused, nothing saved."). In the handheld + panel layout, add a header card at the top
+   product's own words ("The discount is 35 %, over the 20 % limit: refused, nothing saved.").
+   In the handheld + panel layout, add a header card at the top
    (task key and what it shows, plus "Left: … · Right: …") and a step card under the panel.
 5. **Enlarge the fix.** While the changed part of the screen is showing, overlay an enlarged
    crop of it with a thin border, so it can be read on a laptop. Check the crop on a real
@@ -63,16 +63,16 @@ video. Follow all of them for any video about a task, a bug or a fix.
    - One line per step, spoken while it happens.
    - Numbers that explain the scenario belong in the lines (rule 10). A number fixed before the
      take (a setting, the stock the panel shows) goes into the script as it is. A number that
-     changes from take to take (how many tags were read, how many assets an override would
-     remove) is a placeholder in the script you show (`{scanned}`, `{removed}`): fill it from the
+     changes from take to take (how many items were scanned, how many rows an import would
+     change) is a placeholder in the script you show (`{scanned}`, `{removed}`): fill it from the
      recording before you make that line's voice. Never guess it.
    - Acronyms are said as letters, smoothly. On `eleven_v4`, write them in IPA: SKU →
      `/ˌɛs keɪ ˈjuː/`, EPC → `/ˌiː piː ˈsiː/`, RFID → `/ˌɑːr ɛf aɪ ˈdiː/`. Never write
      spaced letters ("S K U"), and never let it be read as a word ("skew").
 8. **Script first.** Show the user the lines **and the panel pages you will record** before
    spending credits, and wait for their OK.
-9. **Test data only.** Record on a demo or test tenant, never on a live customer's tenant. Tell
-   the user what the take created (for example "one real transfer on the demo"). Put any
+9. **Test data only.** Record on a demo or test account, never on a live customer's account. Tell
+   the user what the take created (for example "one real order on the demo"). Put any
    setting you changed for the take back afterwards, and check it after a reload.
 10. **Explain the scenario, not only the screen.** From the video alone, a viewer who never read
     the task must be able to say **when** the behaviour happens and **why**. Showing each page is
@@ -82,19 +82,17 @@ video. Follow all of them for any video about a task, a bug or a fix.
       does, the threshold. Read the conditions from the real source (the code, the panel's own
       help text, the task), never from memory.
     - **Before each result, say the situation that causes it**: what the panel shows before the
-      action (the location's stock, the setting), what the worker does, and the number that
+      action (the stock, the setting), what the worker does, and the number that
       crosses the rule. Show those "before" numbers on the panel too, not only the result.
-    - Good: "002 has 727 assets in stock. I scan only the 17 on my desk and tick Override Entire
-      Cloud Quantities, so the cloud would lose 710 of them: 97.7 %, far over the 10 % limit.
-      With enforcement the upload is refused and nothing is saved." Bad: "The red page shows the
-      value card."
+    - Good: "The shop allows a discount of at most 20 %. I add a code for 35 % to a $400 cart,
+      far over the limit. With the limit turned on, the order is refused and nothing is saved."
+      Bad: "The red page shows the value card."
     - (2026-11-26: a video showed every result page, but the viewer could not tell
       when or why a worker is blocked from uploading.)
 11. **Generic: ready to send to any customer.** A video may be sent to customers, opened from a
     help icon next to a setting, or posted online, so nothing in it may belong to one person or
     one customer.
-    - **A demo account only:** ABC Co. Warehouse Demo, Shopify Demo, or any other demo or test
-      account. Never a live customer's account (rule 9).
+    - **A demo account only:** any demo or test account. Never a live customer's account (rule 9).
     - **No real names, on screen or in the voice:** no developer, no colleague, no customer. The
       signed-in user's name on the handheld and in the panel must be a made-up one, like "Adam
       Smith". If the only account at hand shows a real name, say so before recording and ask;
@@ -103,8 +101,8 @@ video. Follow all of them for any video about a task, a bug or a fix.
       about who asked for the change. It explains what the feature does for the worker.
     - Before the real take, look at a test frame for names: the title bar, the drawer, the
       panel's header and any list of users.
-    - (2026-12-08, from the team lead: "make your videos a thousand percent generic", for every developer's
-      videos, so they can become a video library for customers.)
+    - (2026-12-08: videos had to become fully generic, so they can form a video library for
+      customers.)
 
 Scripts live in `scripts/` next to this file. Claude Code shows this skill's base directory when the skill
 loads; below it is written `<skill dir>`. On Windows, read "On Windows" at the end before you start.
