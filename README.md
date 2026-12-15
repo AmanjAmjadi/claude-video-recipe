@@ -12,7 +12,7 @@ It makes two kinds of video:
 2. **An explainer.** Nothing is recorded: charts, numbers, timelines and screenshots are drawn by code, with
    captions and chapters. For a report, a plan or a proposal.
 
-Every video is **generic**: a demo account (ABC Co. Warehouse Demo, Shopify Demo or any other demo),
+Every video is **generic**: a demo or test account,
 made-up names like "Adam Smith", and no colleague named. So any video can go to a customer as it is.
 
 ## Quick start: let Claude set it up
@@ -45,8 +45,8 @@ wrong, and offer to push the fix to the repo.
 After the restart, ask for your first real video in your own words. For example:
 
 ```text
-Make a short video in my own voice that shows <what you want to show>, in Chrome on the
-ABC Co. demo. Show me the script first.
+Make a short video in my own voice that shows <what you want to show>, in Chrome on our
+demo account. Show me the script first.
 ```
 
 ## Install by hand
@@ -105,8 +105,8 @@ ElevenLabs sound effects; the other six are drawn by code or ffmpeg.
 
 Ask Claude in your own words, for example:
 
-- "Make a video that shows the new Transfer Out check, handheld and panel side by side."
-- "Record two Chrome windows side by side: the panel on the left, <the other page> on the right."
+- "Make a video that shows the new discount limit, the phone app and the admin page side by side."
+- "Record two Chrome windows side by side: the admin page on the left, <the other page> on the right."
 - "Turn this report into a two-minute explainer video."
 
 Claude agrees the script with you before it spends anything, records while you leave the computer alone, and
